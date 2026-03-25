@@ -1,16 +1,66 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Abdullah</h1>
 
-<!--
-**abdullah-chauhdary/abdullah-chauhdary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Frontend Developer | JavaScript | React (Learning)
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&width=500&lines=Frontend+Developer;JavaScript+Enthusiast;React+Learner;Building+Modern+Web+Apps" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧠 Tech Stack
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript" />
+  <img src="https://img.shields.io/badge/React-Learning-blue?style=for-the-badge&logo=react" />
+  <img src="https://img.shields.io/badge/HTML-5-orange?style=for-the-badge&logo=html5" />
+  <img src="https://img.shields.io/badge/CSS-3-blue?style=for-the-badge&logo=css3" />
+  <img src="https://img.shields.io/badge/WordPress-CMS-blue?style=for-the-badge&logo=wordpress" />
+</p>
+
+---
+
+### ⚡ What I Do
+- Build clean, responsive, and user-focused web interfaces  
+- Develop interactive web applications using modern JavaScript  
+- Currently advancing in React.js to build scalable frontend apps  
+- Customize and optimize WordPress websites for performance and usability  
+
+---
+
+### 📈 Currently Learning
+<p>
+  <img src="https://img.shields.io/badge/React.js-In%20Progress-blue?style=flat-square&logo=react" />
+  <img src="https://img.shields.io/badge/API%20Integration-Learning-green?style=flat-square" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=abdullah-chauhdary&show_icons=true&theme=tokyonight" />
+</p>
+
+---
+
+### 🔥 Streak Stats
+<p>
+  <img src="https://streak-stats.demolab.com?user=abdullah-chauhdary&theme=tokyonight" />
+</p>
+
+---
+
+### 👀 Profile Views
+<p>
+  <img src="https://komarev.com/ghpvc/?username=abdullah-chauhdary&label=Profile%20views&color=blue&style=flat" />
+</p>
+
+---
+
+### 📫 Connect with me
+<p>
+  <a href="https://www.linkedin.com/in/abdullah-chauhdary/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
