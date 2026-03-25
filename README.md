@@ -12,10 +12,19 @@ Frontend Developer | JavaScript | React (Learning)
 
 ### 🧠 Tech Stack
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript" />
-  <img src="https://img.shields.io/badge/React-Learning-blue?style=for-the-badge&logo=react" />
   <img src="https://img.shields.io/badge/HTML-5-orange?style=for-the-badge&logo=html5" />
   <img src="https://img.shields.io/badge/CSS-3-blue?style=for-the-badge&logo=css3" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6+-yellow?style=for-the-badge&logo=javascript" />
+  <img src="https://img.shields.io/badge/React-Learning-blue?style=for-the-badge&logo=react" />
+</p>
+
+---
+
+### 🛠️ Tools & Technologies
+<p>
+  <img src="https://img.shields.io/badge/Git-Version%20Control-orange?style=for-the-badge&logo=git" />
+  <img src="https://img.shields.io/badge/GitHub-Code%20Hosting-black?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/badge/VS%20Code-Editor-blue?style=for-the-badge&logo=visualstudiocode" />
   <img src="https://img.shields.io/badge/WordPress-CMS-blue?style=for-the-badge&logo=wordpress" />
 </p>
 
@@ -24,7 +33,7 @@ Frontend Developer | JavaScript | React (Learning)
 ### ⚡ What I Do
 - Build clean, responsive, and user-focused web interfaces  
 - Develop interactive web applications using modern JavaScript  
-- Currently advancing in React.js to build scalable frontend apps  
+- Currently learning React.js to build scalable frontend applications  
 - Customize and optimize WordPress websites for performance and usability  
 
 ---
