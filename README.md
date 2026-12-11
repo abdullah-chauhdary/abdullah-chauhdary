@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Abdullah</h1>
 
 <h3 align="center">
-Frontend Developer | JavaScript | React (Learning)
+Frontend Developer | JavaScript | React 
 </h3>
 
 <p align="center">
